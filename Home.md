@@ -1,4 +1,4 @@
-# Welcome to Blueshot Wiki
+# Welcome to Blueshot
 
 ![Blueshot Logo](https://github.com/Dilli/Blueshot/raw/main/icon.ico)
 
