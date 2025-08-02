@@ -73,37 +73,3 @@ More comprehensive documentation pages are being added. For now, check out:
 **Made with ❤️ by [Dilli](https://github.com/Dilli)**
 
 *If you find Blueshot useful, please consider giving it a ⭐ on GitHub!*
-
-</div>
-```
-
-## 🎯 After Creating the Home Page
-
-Once you've created the Home page, the wiki will be initialized and you can:
-
-1. **Create additional pages** using the "New Page" button
-2. **Use the prepared content** from the `wiki/` folder in your repository
-3. **Follow the linking structure** referenced in the Home page
-
-## 📖 Next Pages to Create
-
-After the Home page, create these pages in order:
-
-1. **Installation-Guide** - Copy content from `wiki/Installation-Guide.md`
-2. **Quick-Start-Tutorial** - Copy content from `wiki/Quick-Start-Tutorial.md`  
-3. **Keyboard-Shortcuts** - Copy content from `wiki/Keyboard-Shortcuts.md`
-
-## 🔧 Alternative: Direct Link Method
-
-If the wiki tab isn't visible, try this direct link:
-https://github.com/Dilli/Blueshot/wiki/_new
-
-This should take you directly to the new page creation interface.
-
-## ✅ Verification
-
-After creating the Home page:
-- Visit https://github.com/Dilli/Blueshot/wiki
-- You should see your Home page content
-- The wiki will now be fully functional
-- You can create additional pages as needed
